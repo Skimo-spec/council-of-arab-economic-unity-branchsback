@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Certificate of Completion - EduLearn">
+  <title>Certificate - EduLearn</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/utilities.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="certificate">
+  
+  <!-- Header (hidden on print) -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="/main" class="header-logo">
+        <span>📚</span>
+        <span>EduLearn</span>
+      </a>
+      
+      <nav class="header-nav">
+        <ul class="nav-menu">
+          <li><a href="/" class="nav-link">Home</a></li>
+          <li><a href="/courses" class="nav-link">Courses</a></li>
+          <li><a href="/about" class="nav-link">About</a></li>
+          <li><a href="/contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      
+      <div class="header-actions">
+        <button class="language-switcher" aria-label="Switch Language">
+          <span>🌐</span>
+          <span class="lang-text">English</span>
+        </button>
+        
+        <div class="user-menu dropdown" style="display: none;">
+          <button class="dropdown-trigger btn btn-ghost">
+            <img src="" alt="User" class="user-avatar" style="width: 32px; height: 32px; border-radius: 50%;">
+            <span class="user-name"></span>
+          </button>
+          <div class="dropdown-menu">
+            <a href="#profile" class="dropdown-item">Profile</a>
+            <div class="dropdown-divider"></div>
+            <a href="#logout" class="dropdown-item logout-btn">Logout</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  
+  <!-- Main Content -->
+<main style="width: 100%;height: 65.3vh; display: flex; justify-content: center; align-items: center;">
+  <h1>Coming Soon !!</h1>
+</main>
+  
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2024 EduLearn. All rights reserved.</p>
+        <button class="language-switcher">
+          <span>🌐</span>
+          <span class="lang-text">English</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- Toast Container -->
+  <div class="toast-container"></div>
+  
+  <!-- Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/translations.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/main.js"></script>
+  
+  <script>
+    // Share buttons
+    document.querySelectorAll('.share-button').forEach(button => {
+      button.addEventListener('click', function() {
+        const platform = this.textContent.trim().split(' ')[1];
+        
+        if (platform === 'Link') {
+          // Copy certificate URL to clipboard
+          const url = window.location.href;
+          navigator.clipboard.writeText(url).then(() => {
+            UI.showToast('Link copied to clipboard!', 'success');
+          });
+        } else {
+          UI.showToast(`Sharing to ${platform}...`, 'info');
+          // In a real app, this would open share dialogs
+        }
+      });
+    });
+  </script>
+</body>
+</html>
+<!-- Scroll to Top Button -->  
+<button class="scroll-to-top" aria-label="Scroll to top"></button> 
+<!-- Scroll to Top Button -->  
+<button class="scroll-to-top" aria-label="Scroll to top"></button> 
+<!-- Scroll to Top Button -->  
+<button class="scroll-to-top" aria-label="Scroll to top"></button> 
